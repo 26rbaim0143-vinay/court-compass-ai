@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Court Compass AI</title>
+<meta name="description" content="Free guide to Indian court process, applicable sections, evidence and timelines. No login, nothing stored.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="#f2c14e" stroke-width="3"/><path d="M24 8l6 16h-12z" fill="#f2c14e"/><path d="M24 40l-6-16h12z" fill="#dbe4ff"/><circle cx="24" cy="24" r="2.5" fill="#0c1533"/></svg>
+  <div><h1>Court Compass <span>AI</span></h1><p>Find your way through the court process and case timelines</p></div>
+ </div>
+ <div class="today" id="today"></div>
+</header>
+<main>
+ <div class="notice">Free · No login · Your answers stay in this browser tab and vanish when you close it.<br>
+ This is general information, not legal advice. Emergency: <b>112</b> · Cyber fraud: <b>1930</b> · Women: <b>181</b> · Child: <b>1098</b> · Free legal aid: <b>15100</b></div>
+ <section id="chat" aria-live="polite"></section>
+ <form id="composer" autocomplete="off">
+  <div id="chips"></div>
+  <div class="row">
+   <input id="text" aria-label="Your answer" placeholder="Type your answer…">
+   <button type="submit">Send</button>
+  </div>
+ </form>
+ <section id="report" hidden></section>
+</main>
+<footer>Court Compass AI · Statistics: National Crime Records Bureau · Verify everything with a qualified advocate.</footer>
+<script src="stats.js"></script>
+<script src="laws.js"></script>
+<script src="flow.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
