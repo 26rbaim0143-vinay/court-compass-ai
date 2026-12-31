@@ -32,6 +32,8 @@
    if(prompt){ prompt.prompt(); prompt=null; return; }
    alert(/iPhone|iPad/i.test(navigator.userAgent)
     ? "In Safari, tap Share, then Add to Home Screen."
+    : /Macintosh/.test(navigator.userAgent) && !/Chrome|Firefox/.test(navigator.userAgent)
+    ? "In Safari, click File, then Add to Dock."
     : "If the app is already installed, open it from the Start menu. Otherwise, in Chrome click the three dots, then Cast, save and share, then Install page as app.");
   };
  })();
