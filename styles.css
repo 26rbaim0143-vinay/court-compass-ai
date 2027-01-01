@@ -40,3 +40,11 @@ label.check{display:flex;gap:8px;align-items:flex-start;font-size:.9rem}label.ch
 footer{color:#aab4d8;font-size:.8rem;text-align:center}
 svg.chart{width:100%;min-width:520px;height:auto}
 @media print{body{background:#fff}header{color:#000}header p{color:#333}#chat,#composer,.notice,.actions,#ai,footer{display:none}.card{break-inside:avoid;border:1px solid #ccc}}
+
+/* optional login and saved history */
+#account{background:#fffdf8;color:#14203d;border-radius:12px;padding:10px 14px;margin:0 0 14px}
+#account summary{cursor:pointer;font-weight:600}
+#account input[type=email],#account input[type=password]{display:block;width:100%;max-width:360px;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid #b9c2d8;border-radius:8px;font:inherit}
+.saved{border-top:1px solid #dde2ee;padding:8px 0}
+.savedtext{white-space:pre-wrap;font-size:14px}
+@media print{#account{display:none}}

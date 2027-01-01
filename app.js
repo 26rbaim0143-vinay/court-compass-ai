@@ -219,8 +219,10 @@ function finish(){
  g.append(src); R.append(g);
 
  R.append(aiCard(info));
- R.append(el("div",{className:"actions"},el("button",{textContent:"Print / save as PDF",onclick:()=>print()}),el("button",{textContent:"Start again (erases everything)",onclick:start})));
- R.hidden=false; R.firstChild.scrollIntoView({behavior:"smooth"});
+ R.append(el("div",{className:"actions"},el("button",{textContent:"Print / save as PDF",onclick:()=>print()}),el("button",{textContent:"Start again",onclick:start})));
+ R.hidden=false;
+ window.onReport?.([...R.querySelectorAll(":scope > .card")].slice(0,4).map(c=>({h:c.querySelector("h2").textContent,text:[...c.children].slice(1).map(n=>n.innerText).join("\n")})), types.map(t=>t.name).join(", ")+" · "+A.state);
+ R.firstChild.scrollIntoView({behavior:"smooth"});
 }
 
 /* ---------- optional free AI second opinion (needs functions/api/ai.js + a key) ---------- */
