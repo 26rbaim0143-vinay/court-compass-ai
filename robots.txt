@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://court-compass-ai-7zr.pages.dev/sitemap.xml
